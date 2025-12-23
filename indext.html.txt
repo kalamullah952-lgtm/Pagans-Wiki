@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Pagans MC | Prole Wiki</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #0b0b0b;
+    color: #e0e0e0;
+}
+
+/* ===== BANNER ===== */
+.banner {
+    height: 260px;
+    background: 
+        linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.9)),
+        url("banner.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: flex-end;
+    padding: 30px;
+}
+
+.banner h1 {
+    font-size: 36px;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.banner span {
+    color: #b30000;
+}
+
+/* ===== LAYOUT ===== */
+.container {
+    display: flex;
+    max-width: 1300px;
+    margin: auto;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+    width: 260px;
+    background: #111;
+    padding: 20px;
+    border-right: 1px solid #333;
+}
+
+.sidebar h3 {
+    border-bottom: 1px solid #333;
+    padding-bottom: 6px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 10px 0;
+}
+
+.sidebar a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    color: #b30000;
+}
+
+/* ===== CONTENT ===== */
+.content {
+    flex: 1;
+    padding: 30px;
+}
+
+/* ===== INFOBOX ===== */
+.infobox {
+    float: right;
+    width: 300px;
+    background: #121212;
+    border: 1px solid #333;
+    padding: 15px;
+    margin-left: 20px;
+}
+
+.infobox img {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.infobox h4 {
+    text-align: center;
+    margin: 5px 0 10px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+}
+
+.infobox p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+/* ===== PATCHES ===== */
+.patches {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.patches img {
+    width: 120px;
+    background: #111;
+    padding: 8px;
+    border: 1px solid #333;
+}
+
+/* ===== TEXT ===== */
+h2 {
+    border-bottom: 1px solid #333;
+    padding-bottom: 6px;
+}
+
+p {
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    color: #777;
+    border-top: 1px solid #333;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <h1>Pagans <span>Motorcycle Club</span></h1>
+</div>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <h3>Contents</h3>
+    <ul>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#history">History</a></li>
+        <li><a href="#migration">Migration</a></li>
+        <li><a href="#clubhouse">Clubhouse</a></li>
+        <li><a href="#patches">Patches & Insignia</a></li>
+    </ul>
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+<!-- INFOBOX -->
+<div class="infobox">
+    <img src="logo_mc.png" alt="Pagans MC Logo">
+    <h4>Library Work</h4>
+    <p><strong>Title:</strong> Pagans Clubs</p>
+    <p><strong>Author:</strong> Brotherhood, Coopartion</p>
+    <p><strong>Published:</strong> 1996</p>
+    <p><strong>Type:</strong> Book</p>
+</div>
+
+<h2 id="overview">Overview</h2>
+<p>
+Pagans MC was established in Nevada by a small group of motorcycle riders who valued independence, loyalty,
+and brotherhood. Bound by the road, the club embraced freedom above all else.
+</p>
+
+<h2 id="history">Early History</h2>
+<p>
+The early days were defined by long rides, shared danger, and mutual respect. As outside pressure increased,
+the club faced a turning point that would define its future.
+</p>
+
+<h2 id="migration">Migration to Montgomery</h2>
+<p>
+With limited resources but unbroken resolve, the brotherhood packed their bikes and moved east. The journey
+was a trial of endurance, unity, and faith in their code.
+</p>
+
+<h2 id="clubhouse">The Clubhouse</h2>
+<p>
+Upon arrival, members constructed their own clubhouse — a symbol of permanence, authority, and rebirth.
+It became the nerve center of operations and identity.
+</p>
+
+<h2 id="patches">Patches & Insignia</h2>
+<div class="patches">
+    <img src="front_patchs-1.png" alt="Front Patch">
+    <img src="stripes_part1.png" alt="Stripes">
+</div>
+
+<div class="footer">
+    Prole Wiki | Roleplay Fiction Only | Motorcycle Club Lore
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
